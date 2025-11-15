@@ -1,0 +1,13 @@
+# Automatically normalize text files
+* text=auto
+
+# Force Jupyter notebooks to use LF line endings
+*.ipynb text eol=lf
+
+# Optional: force specific file types to use LF
+*.sh text eol=lf
+*.py text eol=lf
+*.js text eol=lf
+*.ts text eol=lf
+*.html text eol=lf
+*.css text eol=lf
